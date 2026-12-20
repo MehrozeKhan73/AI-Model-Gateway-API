@@ -1936,10 +1936,10 @@
     },
     "docs-version-report.md": {
       "FilePath": "docs-version-report.md",
-      "Version": "1.0.222",
-      "LastModified": "2026-12-19T07:15:56.624256",
-      "ContentHash": "4e831d0d00c00c7b",
-      "GitCommit": "143d4516",
+      "Version": "1.0.223",
+      "LastModified": "2026-12-20T07:25:03.916264",
+      "ContentHash": "f31670b91abe35cb",
+      "GitCommit": "716f5baf",
       "Author": "GitHub Action",
       "ChangeSummary": "",
       "Dependencies": []
@@ -2006,14 +2006,6 @@
     }
   },
   "changes": [
-    {
-      "FilePath": "docs-version-report.md",
-      "OldVersion": "1.0.132",
-      "NewVersion": "1.0.133",
-      "ChangeType": "MODIFIED",
-      "Timestamp": "2026-09-20T07:17:41.926679",
-      "Description": "文档modified"
-    },
     {
       "FilePath": "docs-version-report.md",
       "OldVersion": "1.0.133",
@@ -2725,7 +2717,15 @@
       "ChangeType": "MODIFIED",
       "Timestamp": "2026-12-19T07:15:56.624269",
       "Description": "文档modified"
+    },
+    {
+      "FilePath": "docs-version-report.md",
+      "OldVersion": "1.0.222",
+      "NewVersion": "1.0.223",
+      "ChangeType": "MODIFIED",
+      "Timestamp": "2026-12-20T07:25:03.916270",
+      "Description": "文档modified"
     }
   ],
-  "last_updated": "2026-12-19T07:16:00.564643"
+  "last_updated": "2026-12-20T07:25:07.502765"
 }
